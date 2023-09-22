@@ -24,6 +24,7 @@ All project specific communication will be handled within this repository. Use t
 * The reviewer checks the implemented ticket for correctness, completeness and quality and leaves comments in the PR or the ticket if necessary.
 * If changes are necessary, comment it in the pull request.
 * To achieve a uniform standard, follow https://google.github.io/eng-practices/review/[Google's Code Review Developer Guide]
+
 ## Development Review
 
 ## Documentation
