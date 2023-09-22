@@ -3,21 +3,27 @@
 This page will guide you through the main lean principles applying to this repo, its processes, how you can participate.
 
 ## Working Agreement
-
-* Technical Excellence - Keep on improving, stabilizing, improving quality of the core app and functions at any time
-** Thinking about testing
-** Clean Code
-** Technical Excellence Thinking
-* Continuous Improvement Towards Perfection
-* Lean Thinking
+* We work as one team towards a common goal, vision and clear scope. 
+* We make sure everyone's voice is heard and listened to.
+* Technical Excellence - Keep on improving, stabilizing, improving quality of this project at any time
+* Clean Code
+* Technical Excellence with a lean approach
 * Keep break the complexity down 
 
 ## Communication
+For Tractus-X project relevant topics use:
+If you need to get in contact with the Catena-X e.v. association use: 
+All project specific communication will be handled within this repository. Use the Issues, the comment functionalities to get in contact with the community.
 
 ## Code Management
+* Commits according to the following convention: <type>(optional scope):[<Ticket_ID>] <description> (link to Commit-Standards: ConventionalCommits.org)
 
 ## Review process
-
+* Ask a team member to perform the review, in the daily and assign the ticket accordingly. Assign the PR to the team member.
+* PR's should take precedence over starting new tasks. Getting some things done is better than starting many things.
+* The reviewer checks the implemented ticket for correctness, completeness and quality and leaves comments in the PR or the ticket if necessary.
+* If changes are necessary, comment it in the pull request.
+* To achieve a uniform standard, follow https://google.github.io/eng-practices/review/[Google's Code Review Developer Guide]
 ## Development Review
 
 ## Documentation
