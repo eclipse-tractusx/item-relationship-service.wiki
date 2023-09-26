@@ -27,6 +27,15 @@ All project specific communication will be handled within this repository. Use t
 
 ## Development Review
 
+# Process Diagramm
+
+```mermaid
+%%{init: {'theme':'dark'}}%%
+flowchart TD
+0((start))
+
+```
+
 ## Documentation
 
 * https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Documentation/irs_arc42[Data Chain Kith]
