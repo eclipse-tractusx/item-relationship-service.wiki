@@ -29,3 +29,6 @@ All project specific communication will be handled within this repository. Use t
 
 ## Documentation
 
+* https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Documentation/irs_arc42[Data Chain Kith] document
+* https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Software%20Development%20View/Specification[IRS API Spec]
+
