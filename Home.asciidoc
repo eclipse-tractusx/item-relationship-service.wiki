@@ -41,3 +41,6 @@ flowchart TD
 * https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Documentation/irs_arc42[Data Chain Kith]
 * https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Software%20Development%20View/Specification[IRS API Spec]
 * all documents can be edited https://github.com/eclipse-tractusx/item-relationship-service/tree/main/docs/src/docs[here]
+
+# You want to Contribute
+ use this https://eclipse-tractusx.github.io/community/
