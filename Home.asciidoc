@@ -43,4 +43,4 @@ flowchart TD
 * all documents can be edited https://github.com/eclipse-tractusx/item-relationship-service/tree/main/docs/src/docs[here]
 
 # You want to Contribute
- use this https://eclipse-tractusx.github.io/community/
+use this https://eclipse-tractusx.github.io/community/
