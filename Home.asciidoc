@@ -16,7 +16,7 @@ If you need to get in contact with the Catena-X e.v. association use:
 All project specific communication will be handled within this repository. Use the Issues, the comment functionalities to get in contact with the community.
 
 ## Code Management
-* Commits according to the following convention: <type>(optional scope):[<Ticket_ID>] <description> (link to Commit-Standards: ConventionalCommits.org)
+* Commits according to the following convention: <type>(optional scope):[<Ticket_ID>] <description> link to https://www.conventionalcommits.org/en/v1.0.0/[ConventionalCommits.org]
 
 ## Review process
 * Ask a team member to perform the review, in the daily and assign the ticket accordingly. Assign the PR to the team member.
