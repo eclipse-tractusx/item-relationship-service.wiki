@@ -23,7 +23,7 @@ Use:
 
 more information on how to be part of the community: https://eclipse-tractusx.github.io/community/[https://eclipse-tractusx.github.io/community/]
 
-# IRS project state diagram
+# IRS Project States
 
 ```mermaid
 %%{init: {'theme':'dark'}}%%
@@ -53,7 +53,7 @@ flowchart LR
 ## INBOX
 All new issues (Bugs, Stories, Security vulerabilities) will be collected in the inbox.
 
-## Backlog
+## BACKLOG
 Issues which have already been sighted and some first refinement has been conducted. Issues within the backlog are reasonable items, which will be further dealt within the development of this project. **The issue needs to match to the vision and mission of this project!**
 
 ## NEXT
@@ -65,14 +65,14 @@ Currently Issues, which work is in progress.
 ## IN REVIEW
 Issues on which the review process and test are being conducted.
 
-### Review process
+### Review Process
 * Ask a team member to perform the review, in the daily and assign the ticket accordingly. Assign the PR to the team member.
 * PR's should take precedence over starting new tasks. Getting some things done is better than starting many things.
 * The reviewer checks the implemented ticket for correctness, completeness and quality and leaves comments in the PR or the ticket if necessary.
 * If changes are necessary, comment it in the pull request.
 * To achieve a uniform standard, follow https://google.github.io/eng-practices/review/[Google's Code Review Developer Guide]
 
-### Test process
+### Test Process
 * Currently done outside of this project!
 
 ## DONE
