@@ -95,9 +95,9 @@ Steps:
 ## Branching
 * main dev work is done on feature branches
 * Branches must be prefixed according to their nature:
- * **feature/*** - for implementing user stories
- * **fix/*** - for fixing bugs that appeared in the main branch
- * **chore/*** - any small change without any impact on the software
+** **feature/*** - for implementing user stories
+** **fix/*** - for fixing bugs that appeared in the main branch
+** **chore/*** - any small change without any impact on the software
 **Branch Name:**
 * MUST contain: Subject of issue (Abbreviation of Issue without using spaces / use "-" to connect) 
 
