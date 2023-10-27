@@ -48,7 +48,7 @@ see https://www.conventionalcommits.org/en/v1.0.0/[ConventionalCommits.org] for 
 ```mermaid
 %%{init: {'theme':'dark'}}%%
 flowchart LR
-    0([new issue/ bug/ security])
+    0([new issue\n bug\nsecurity])
     inbox([INBOX])
     backlog([BACKLOG])
     next(NEXT)
