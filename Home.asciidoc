@@ -49,6 +49,8 @@ flowchart LR
     style inr fill:#cc6b2c1a,stroke:#cc6b2c66,stroke-width:0.5px,color:#cc6b2c
     style done fill:#986ee21a,stroke:#986ee266,stroke-width:0.5px,color:#986ee2
 ```
+image:https://github.com/eclipse-tractusx/item-relationship-service/assets/48311334/14ba6fd5-d38e-4c4b-8441-706699eceada[githubprocess]
+
 
 ## INBOX
 All new issues (Bugs, Stories, Security vulerabilities) will be collected in the inbox.
@@ -78,11 +80,6 @@ Issues on which the review process and test are being conducted.
 ## DONE
 Issues which are completed
 
-# Github Workflow
-![image](https://github.com/eclipse-tractusx/item-relationship-service/assets/48311334/14ba6fd5-d38e-4c4b-8441-706699eceada)
-
-![image](https://github.com/eclipse-tractusx/item-relationship-service/assets/48311334/b9438a0c-af83-4628-a8e7-2c684579602c)
-
 
 # Code Management
 * Commits according to the following convention:
@@ -101,6 +98,9 @@ Steps:
 * If Review needs to be planned: Use PR's or Issues comment functionality to get in contact with a project committer
 
 # Branching
+
+image:https://github.com/eclipse-tractusx/item-relationship-service/assets/48311334/b9438a0c-af83-4628-a8e7-2c684579602c)[branching]
+
 * main dev work is done on feature branches
 * Branches must be prefixed according to their nature:
 ** **feature/*** - for implementing user stories
