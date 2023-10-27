@@ -22,28 +22,7 @@ Use:
 - **discussions** to participate an conceptual work
 to get in contact with the community.
 
-
-## Code Management
-* Commits according to the following convention: 
-```
-<type>(optional scope):[<Ticket_ID>] <description>
-```
-see https://www.conventionalcommits.org/en/v1.0.0/[ConventionalCommits.org] for more information
-
-## Review process
-* Ask a team member to perform the review, in the daily and assign the ticket accordingly. Assign the PR to the team member.
-* PR's should take precedence over starting new tasks. Getting some things done is better than starting many things.
-* The reviewer checks the implemented ticket for correctness, completeness and quality and leaves comments in the PR or the ticket if necessary.
-* If changes are necessary, comment it in the pull request.
-* To achieve a uniform standard, follow https://google.github.io/eng-practices/review/[Google's Code Review Developer Guide]
-
-## Development Review
-
-# Process Diagramm
-
-
-
-# Chart
+## IRS project state diagram
 
 ```mermaid
 %%{init: {'theme':'dark'}}%%
@@ -55,8 +34,6 @@ flowchart LR
     wip(WORK IN PROGRESS)
     inr(IN REVIEW)
     done(DONE)
-
-
     0 --> inbox
     inbox -.->|refinement\nmeeting| backlog
     backlog -.->|iteration planning\nmeeting| next
@@ -72,6 +49,40 @@ flowchart LR
     style done fill:#986ee21a,stroke:#986ee266,stroke-width:0.5px,color:#986ee2
 ```
 
+### INBOX
+All new issues (Bugs, Stories, Security vulerabilities) will be collected in the inbox.
+
+### Backlog
+Issues which have already been sighted and some first refinement has been conducted. Issues within the backlog are reasonable items, which will be further dealt within the development of this project. **The issue needs to match to the vision and mission of this project!**
+
+### NEXT
+This State reflects a Sprint based log of issues, which are planned to be finished within the sprint.
+
+### WIP
+Currently Issues, which work is in progress. 
+
+### IN REVIEW
+Issues on which the review process and test are being conducted.
+
+#### Review process
+* Ask a team member to perform the review, in the daily and assign the ticket accordingly. Assign the PR to the team member.
+* PR's should take precedence over starting new tasks. Getting some things done is better than starting many things.
+* The reviewer checks the implemented ticket for correctness, completeness and quality and leaves comments in the PR or the ticket if necessary.
+* If changes are necessary, comment it in the pull request.
+* To achieve a uniform standard, follow https://google.github.io/eng-practices/review/[Google's Code Review Developer Guide]
+
+#### Test process
+* Currently done outside of this project!
+
+### DONE
+Issues which are completed
+
+## Code Management
+* Commits according to the following convention:
+```
+<type>(optional scope):[<Ticket_ID>] <description>
+```
+see https://www.conventionalcommits.org/en/v1.0.0/[ConventionalCommits.org] for more information
 
 ## Documentation
 
