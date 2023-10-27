@@ -88,6 +88,7 @@ see https://www.conventionalcommits.org/en/v1.0.0/[ConventionalCommits.org] for 
 The goal is that the maximal life cycle of a pull request: **1.5 days**.
 
 Steps:
+
 * Every developer creating a pull request is responsible to assign a reviewer.
 * Please check the availability of a reviewer.
 * If Review needs to be planned: Use PR's or Issues comment functionality to get in contact with a project committer
