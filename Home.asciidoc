@@ -41,9 +41,13 @@ see https://www.conventionalcommits.org/en/v1.0.0/[ConventionalCommits.org] for 
 
 # Process Diagramm
 
+
+
+# Chart
+
 ```mermaid
 %%{init: {'theme':'dark'}}%%
-flowchart TD
+flowchart LR
     0([new issue/ bug/ security])
     inbox([INBOX])
     backlog([BACKLOG])
@@ -51,15 +55,23 @@ flowchart TD
     wip(WORK IN PROGRESS)
     inr(IN REVIEW)
     done(DONE)
+
+
     0 --> inbox
-    inbox -..->|refinement
-    meeting| backlog
-    backlog -..->|iteration planning
-    meeting| next
+    inbox -.->|refinement\nmeeting| backlog
+    backlog -.->|iteration planning\nmeeting| next
     next -.-> wip
     wip -.-> inr
     inr -.-> done
+    
+    style inbox fill:#2d333b,stroke:#444c56,stroke-width:0.5px,color:#768390
+    style backlog fill:#4184e41a,stroke:#4184e466,stroke-width:0.5px,color:#539bf5
+    style next fill:#46954a26,stroke:#46954a66,stroke-width:0.5px,color:#57ab5a
+    style wip fill:#ae7c1426,stroke:#ae7c1466,stroke-width:0.5px,color:#c69026
+    style inr fill:#cc6b2c1a,stroke:#cc6b2c66,stroke-width:0.5px,color:#cc6b2c
+    style done fill:#986ee21a,stroke:#986ee266,stroke-width:0.5px,color:#986ee2
 ```
+
 
 ## Documentation
 
