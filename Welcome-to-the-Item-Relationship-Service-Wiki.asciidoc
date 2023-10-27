@@ -1,6 +1,6 @@
 This page will guide you through the main lean principles applying to this project, its processes, how you can participate.
 
-## Working Agreement
+# Working Agreement
 * We work as one team towards a common goal, vision and clear scope. 
 * We make sure everyone's voice is heard and listened to.
 * Technical Excellence - Keep on improving, stabilizing, improving quality of this project at any time
@@ -8,7 +8,7 @@ This page will guide you through the main lean principles applying to this proje
 * Technical Excellence with a lean approach
 * Keep break the complexity down 
 
-## Communication
+# Communication Channels
 For Tractus-X project relevant topics use:
 If you need to get in contact with the Catena-X e.v. association use: https://catena-x.net/en/offers-standards/item-relationship-service or 
 mailto:info@catena-x.net[info@catena-x.net,subject,body]
@@ -19,9 +19,11 @@ Use:
 * **issues** for bugs, or security voulnerabilities
 * **comments** to participate on features or stories topics
 * **discussions** to participate an conceptual work
-to get in contact with the community.
+* **chat** to get direct contact with the team https://chat.eclipse.org/#/room/#automotive.tractusx:matrix.eclipse.org[https://chat.eclipse.org]
 
-## IRS project state diagram
+more information on how to be part of the community: https://eclipse-tractusx.github.io/community/[https://eclipse-tractusx.github.io/community/]
+
+# IRS project state diagram
 
 ```mermaid
 %%{init: {'theme':'dark'}}%%
@@ -48,42 +50,42 @@ flowchart LR
     style done fill:#986ee21a,stroke:#986ee266,stroke-width:0.5px,color:#986ee2
 ```
 
-### INBOX
+## INBOX
 All new issues (Bugs, Stories, Security vulerabilities) will be collected in the inbox.
 
-### Backlog
+## Backlog
 Issues which have already been sighted and some first refinement has been conducted. Issues within the backlog are reasonable items, which will be further dealt within the development of this project. **The issue needs to match to the vision and mission of this project!**
 
-### NEXT
+## NEXT
 This State reflects a Sprint based log of issues, which are planned to be finished within the sprint.
 
-### WIP
+## WIP
 Currently Issues, which work is in progress. 
 
-### IN REVIEW
+## IN REVIEW
 Issues on which the review process and test are being conducted.
 
-#### Review process
+### Review process
 * Ask a team member to perform the review, in the daily and assign the ticket accordingly. Assign the PR to the team member.
 * PR's should take precedence over starting new tasks. Getting some things done is better than starting many things.
 * The reviewer checks the implemented ticket for correctness, completeness and quality and leaves comments in the PR or the ticket if necessary.
 * If changes are necessary, comment it in the pull request.
 * To achieve a uniform standard, follow https://google.github.io/eng-practices/review/[Google's Code Review Developer Guide]
 
-#### Test process
+### Test process
 * Currently done outside of this project!
 
-### DONE
+## DONE
 Issues which are completed
 
-## Code Management
+# Code Management
 * Commits according to the following convention:
 ```
 <type>(optional scope):[<Ticket_ID>] <description>
 ```
 see https://www.conventionalcommits.org/en/v1.0.0/[ConventionalCommits.org] for more information
 
-## Pull Request
+# Pull Request
 The goal is that the maximal life cycle of a pull request: **1.5 days**.
 
 Steps:
@@ -92,7 +94,7 @@ Steps:
 * Please check the availability of a reviewer.
 * If Review needs to be planned: Use PR's or Issues comment functionality to get in contact with a project committer
 
-## Branching
+# Branching
 * main dev work is done on feature branches
 * Branches must be prefixed according to their nature:
 ** **feature/*** - for implementing user stories
@@ -102,11 +104,8 @@ Steps:
 * MUST contain: Subject of issue (Abbreviation of Issue without using spaces / use "-" to connect) 
 
 
-## Documentation
+# Documentation
 
 * https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Documentation/irs_arc42[Data Chain Kith]
 * https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Software%20Development%20View/Specification[IRS API Spec]
 * all documents can be edited https://github.com/eclipse-tractusx/item-relationship-service/tree/main/docs/src/docs[here]
-
-# You want to Contribute
-use this https://eclipse-tractusx.github.io/community/
