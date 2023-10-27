@@ -17,9 +17,10 @@ mailto:info@catena-x.net[info@catena-x.net,subject,body]
 
 All project specific communication will be handled within this repository. 
 Use:
-- **issues** for bugs, or security voulnerabilities
-- **comments** to participate on features or stories topics
-- **discussions** to participate an conceptual work
+
+* **issues** for bugs, or security voulnerabilities
+* **comments** to participate on features or stories topics
+* **discussions** to participate an conceptual work
 to get in contact with the community.
 
 ## IRS project state diagram
