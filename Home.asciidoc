@@ -1,6 +1,6 @@
 # Welcome to the Item Relationship Service Wiki
 
-This page will guide you through the main lean principles applying to this repo, its processes, how you can participate.
+This page will guide you through the main lean principles applying to this project, its processes, how you can participate.
 
 ## Working Agreement
 * We work as one team towards a common goal, vision and clear scope. 
