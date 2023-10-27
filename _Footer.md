@@ -1,1 +1,1 @@
-![logo_tractus-x.svg](https://eclipse-tractusx.github.io/img/logo_tractus-x.svg)# 
+![logo_tractus-x.svg](https://eclipse-tractusx.github.io/img/logo_tractus-x.svg)
