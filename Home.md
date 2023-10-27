@@ -106,6 +106,6 @@ Steps:
 
 # Documentation
 
-* https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Documentation/irs_arc42[Data Chain Kith]
-* https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Software%20Development%20View/Specification[IRS API Spec]
-* all documents can be edited https://github.com/eclipse-tractusx/item-relationship-service/tree/main/docs/src/docs[here]
+* (https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Documentation/irs_arc42)[Data Chain Kith]
+* (https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Software%20Development%20View/Specification)[IRS API Spec]
+* product documentation is managed (https://github.com/eclipse-tractusx/item-relationship-service/tree/main/docs/src/docs)[here]
