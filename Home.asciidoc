@@ -12,11 +12,23 @@ This page will guide you through the main lean principles applying to this proje
 
 ## Communication
 For Tractus-X project relevant topics use:
-If you need to get in contact with the Catena-X e.v. association use: 
-All project specific communication will be handled within this repository. Use the Issues, the comment functionalities to get in contact with the community.
+If you need to get in contact with the Catena-X e.v. association use: https://catena-x.net/en/offers-standards/item-relationship-service or 
+mailto:info@catena-x.net[info@catena-x.net,subject,body]
+
+All project specific communication will be handled within this repository. 
+Use:
+- **issues** for bugs, or security voulnerabilities
+- **comments** to participate on features or stories topics
+- **discussions** to participate an conceptual work
+to get in contact with the community.
+
 
 ## Code Management
-* Commits according to the following convention: <type>(optional scope):[<Ticket_ID>] <description> see https://www.conventionalcommits.org/en/v1.0.0/[ConventionalCommits.org] for more information
+* Commits according to the following convention: 
+```
+<type>(optional scope):[<Ticket_ID>] <description>
+```
+see https://www.conventionalcommits.org/en/v1.0.0/[ConventionalCommits.org] for more information
 
 ## Review process
 * Ask a team member to perform the review, in the daily and assign the ticket accordingly. Assign the PR to the team member.
