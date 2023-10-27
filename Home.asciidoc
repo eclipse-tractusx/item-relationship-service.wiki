@@ -84,6 +84,24 @@ Issues which are completed
 ```
 see https://www.conventionalcommits.org/en/v1.0.0/[ConventionalCommits.org] for more information
 
+## Pull Request
+The goal is that the maximal life cycle of a pull request: **1.5 days**.
+
+Steps:
+* Every developer creating a pull request is responsible to assign a reviewer.
+* Please check the availability of a reviewer.
+* If Review needs to be planned: Use PR's or Issues comment functionality to get in contact with a project committer
+
+## Branching
+* main dev work is done on feature branches
+* Branches must be prefixed according to their nature:
+ * **feature/*** - for implementing user stories
+ * **fix/*** - for fixing bugs that appeared in the main branch
+ * **chore/*** - any small change without any impact on the software
+**Branch Name:**
+* MUST contain: Subject of issue (Abbreviation of Issue without using spaces / use "-" to connect) 
+
+
 ## Documentation
 
 * https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Documentation/irs_arc42[Data Chain Kith]
