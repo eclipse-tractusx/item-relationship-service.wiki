@@ -82,7 +82,7 @@ Issues which are completed
 
 ## WONT DO
 This status will not be part of the boards. If tickets need to be close, which will not be implemented, the Github functionality to close an issue is being used!
-![image](https://github.com/eclipse-tractusx/item-relationship-service/assets/48311334/aee4666d-1b9b-4b4b-8757-e9008c16bee8)
+image:https://github.com/eclipse-tractusx/item-relationship-service/assets/48311334/aee4666d-1b9b-4b4b-8757-e9008c16bee8[github-close.jpg]
 
 
 # Code Management
