@@ -5,11 +5,5 @@ Issues which need to be transfered to the project -> https://github.com/eclipse-
 
 # Iteration Information
 
-## PI 11 Iteration 3
-### Goal
-### Temporary Roles
-#### Minister Security Pawel Sosnowski
-Timebox: 2h 
-- [ ] Has Veracode been checked?
-- [ ] Has Invict has been checked? 
-- [ ] Has Dashtool IP on Tractus-X been checked?
+You will find information regarding Sprint specific information within the discussions.
+e.g. https://github.com/eclipse-tractusx/item-relationship-service/discussions/314 
