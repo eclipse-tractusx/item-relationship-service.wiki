@@ -8,5 +8,8 @@ Issues which need to be transfered to the project -> https://github.com/eclipse-
 ## PI 11 Iteration 3
 ### Goal
 ### Temporary Roles
-#### Minister Security 
-- [ ] task1
+#### Minister Security Pawel Sosnowski
+Timebox: 2h 
+- [ ] Has Veracode been checked?
+- [ ] Has Invict has been checked? 
+- [ ] Has Dashtool IP on Tractus-X been checked?
