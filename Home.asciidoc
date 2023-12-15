@@ -8,6 +8,22 @@ This page will guide you through the main lean principles applying to this proje
 It abstracts the access from separated digital twins towards a connected data chain of twins and provides those.
 It enables to apply business logic on complex distributed digital twins across company borders.``
 
+## Description
+
+In general, the following applies to the IRS:
+
+The Catena-X data sovereignty principles apply to the Item Relationship Service
+Data Access, policies, and contract negotiation will be done by the EDC
+The IRS simplifies the interaction with data chains, which are based on the digital twin concept and the designed relationships between these digital twins.
+
+
+
+
+## Capabilities
+The IRS enables to apply business logic along a distributed data chain, for example aggregation of certificates along the value chain.
+
+Ad-hoc development of continuous data chains across company boundaries for empowerment of the use cases Circular Economy, Traceability, Quality and the European supply chain act.
+
 # Working Agreement
 * We work as one team towards a common goal, vision and clear scope. 
 * We make sure everyone's voice is heard and listened to.
