@@ -2,7 +2,7 @@ This page will guide you through the main lean principles applying to this proje
 
 # Vision and Mission Statement
 
-[Vision and Mission Statement](https://github.com/eclipse-tractusx/item-relationship-service?tab=readme-ov-file#vision-and-mission-statement)
+(Vision and Mission Statement)[https://github.com/eclipse-tractusx/item-relationship-service?tab=readme-ov-file#vision-and-mission-statement]
 
 ## Description
 
