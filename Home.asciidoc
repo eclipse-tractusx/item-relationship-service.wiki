@@ -1,5 +1,7 @@
 This page will guide you through the main lean principles applying to this project, its processes, how you can participate.
 
+![IRS_Logo](https://github.com/eclipse-tractusx/item-relationship-service/assets/100209308/37f8d71e-cadc-4958-bf2d-d70760ec8fb3)
+
 # Vision and Mission Statement
 
 https://github.com/eclipse-tractusx/item-relationship-service?tab=readme-ov-file#vision-and-mission-statement[Vision and Mission Statement]
