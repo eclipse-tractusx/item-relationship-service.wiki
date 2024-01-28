@@ -1,6 +1,5 @@
 This page will guide you through the main lean principles applying to this project, its processes, how you can participate.
 
-![IRS_Logo](https://github.com/eclipse-tractusx/item-relationship-service/assets/100209308/37f8d71e-cadc-4958-bf2d-d70760ec8fb3)
 
 # Vision and Mission Statement
 
@@ -97,7 +96,7 @@ Issues on which the review process and test are being conducted.
 * To achieve a uniform standard, follow https://google.github.io/eng-practices/review/[Google's Code Review Developer Guide]
 
 ### Test Process
-* Currently done outside of this project!
+* Currently done outside this project!
 
 ## DONE
 Issues which are completed
