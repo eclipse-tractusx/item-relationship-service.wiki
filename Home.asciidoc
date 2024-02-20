@@ -44,10 +44,10 @@ Use:
 
 more information on how to be part of the community: https://eclipse-tractusx.github.io/community/[https://eclipse-tractusx.github.io/community/]
 
-## Usage of Communication about CVEs  
+##  Usage of Communication channels 
 
 ### Matrix IRS Chat 
-[Matrix Chat ](https://matrix.to/#/#tractusx-irs:matrix.eclipse.org)
+[Matrix Chat](https://matrix.to/#/#tractusx-irs:matrix.eclipse.org)
 * Technical discussions
 * Feature discussions
 * Communication about CVEs  
