@@ -47,12 +47,14 @@ more information on how to be part of the community: https://eclipse-tractusx.gi
 ##  Usage of Communication channels 
 
 ### Matrix IRS Chat 
-[Matrix Chat](https://matrix.to/#/#tractusx-irs:matrix.eclipse.org)
+
+https://matrix.to/#/#tractusx-irs:matrix.eclipse.org[Matrix IRS Chat]
 * Technical discussions
 * Feature discussions
 * Communication about CVEs  
 
 ### Teams IRS Chat 
+
 * Deployment on CATENA-X infrastructure 
 * Absence Notifications 
 * Sick Leave / Vacation 
