@@ -49,6 +49,7 @@ more information on how to be part of the community: https://eclipse-tractusx.gi
 ### Matrix IRS Chat 
 
 https://matrix.to/#/#tractusx-irs:matrix.eclipse.org[Matrix IRS Chat]
+
 * Technical discussions
 * Feature discussions
 * Communication about CVEs  
