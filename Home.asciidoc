@@ -44,7 +44,7 @@ Use:
 
 more information on how to be part of the community: https://eclipse-tractusx.github.io/community/[https://eclipse-tractusx.github.io/community/]
 
-##  Usage of Communication channels 
+##  Purpose to Communication Channel mapping 
 
 ### Matrix IRS Chat 
 
