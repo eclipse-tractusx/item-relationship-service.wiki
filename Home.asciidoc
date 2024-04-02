@@ -158,3 +158,26 @@ image:https://github.com/eclipse-tractusx/item-relationship-service/assets/48311
 * https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Documentation/irs_arc42[Data Chain Kith]
 * https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Software%20Development%20View/Specification[IRS API Spec]
 * product documentation is managed https://github.com/eclipse-tractusx/item-relationship-service/tree/main/docs/src/docs[here]
+
+# Definition of Ready
+.  Are all acceptance criteria of the user story met?
+.  Has the user story been approved by the product owner?
+.  Does the user story have no open "high" and "critical" defects?
+.  Has a code review been performed?
+.  Were the code conventions for the implementation followed?
+.  Is the application deployed on the integration/production environment?
+.  Have all system, integration and user acceptance tests been successfully executed and documented?
+.  Is the user, operations, and maintenance documentation updated to include the user story content?
+.  Changelog CHANEGLOG.md is updated 
+.  Is the developer documentation created?
+.  Has the user story been approved by the test manager
+.  PullRequest to Tractus-X was opened.
+.  In case of new dependency - IP Clearing (DASH) Tool was executed
+.  Eclipse intellectual property check was executed  
+
+
+
+
+# Definition of Done 
+
+
