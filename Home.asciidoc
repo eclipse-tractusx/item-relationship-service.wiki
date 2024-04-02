@@ -123,6 +123,33 @@ Issues which are completed
 This status will not be part of the boards. If tickets need to be close, which will not be implemented, the Github functionality to close an issue is being used!
 image:https://github.com/eclipse-tractusx/item-relationship-service/assets/48311334/aee4666d-1b9b-4b4b-8757-e9008c16bee8[github-close.jpg]
 
+# Definition of Ready (DoR)
+.  Issue The User Story has a short and comprehensive summary/title
+.  Person, who is responsible for getting the user story within one iteration done.
+.  User Story As a <type of user>, I want <specific goal> so that <specific reason>.
+.  Linked Issues is used to show up dependencies and links to parent features
+.  The User Story is estimated   (Story Points) (e.g. using the Fibonacci sequence). (The effort involved in documentation, creation of test cases, implementation of the non-functional requirements, if applicable, etc. must also be taken into consideration.)
+.  The User Story has sufficient acceptance criteria and is accepted by the team
+.  Acceptance Criteria is written in the GIVEN-WHEN-THEN format, if applicable.
+.  The non-functional requirements applicable to the User Story are mentioned and accepted by the team
+
+# Definition of Done (DoD)
+.  Are all acceptance criteria of the user story met?
+.  Has the user story been approved by the product owner?
+.  Does the user story have no open "high" and "critical" defects?
+.  Has a code review been performed?
+.  Successful business and technical tests if applicable
+.  Were the code conventions for the implementation followed?
+.  Is the application deployed on the integration/production environment?
+.  Have all system, integration and user acceptance tests been successfully executed and documented?
+.  Is the user, operations, and maintenance documentation updated to include the user story content?
+.  Changelog CHANEGLOG.md is updated 
+.  Is the developer documentation created?
+.  Has the user story been approved by the test manager
+.  PullRequest to Tractus-X was opened.
+.  In case of new dependency - IP Clearing (DASH) Tool was executed
+.  Eclipse intellectual property check was executed  
+
 
 # Code Management
 * Commits according to the following convention:
@@ -159,32 +186,3 @@ image:https://github.com/eclipse-tractusx/item-relationship-service/assets/48311
 * https://eclipse-tractusx.github.io/docs-kits/kits/Data%20Chain%20Kit/Software%20Development%20View/Specification[IRS API Spec]
 * product documentation is managed https://github.com/eclipse-tractusx/item-relationship-service/tree/main/docs/src/docs[here]
 
-# Definition of Ready
-.  Are all acceptance criteria of the user story met?
-.  Has the user story been approved by the product owner?
-.  Does the user story have no open "high" and "critical" defects?
-.  Has a code review been performed?
-.  Successful business and technical tests if applicable
-.  Were the code conventions for the implementation followed?
-.  Is the application deployed on the integration/production environment?
-.  Have all system, integration and user acceptance tests been successfully executed and documented?
-.  Is the user, operations, and maintenance documentation updated to include the user story content?
-.  Changelog CHANEGLOG.md is updated 
-.  Is the developer documentation created?
-.  Has the user story been approved by the test manager
-.  PullRequest to Tractus-X was opened.
-.  In case of new dependency - IP Clearing (DASH) Tool was executed
-.  Eclipse intellectual property check was executed  
-
-
-
-
-# Definition of Done 
-.  Issue The User Story has a short and comprehensive summary/title
-.  Person, who is responsible for getting the user story within one iteration done.
-.  User Story As a <type of user>, I want <specific goal> so that <specific reason>.
-.  Linked Issues is used to show up dependencies and links to parent features
-.  The User Story is estimated   (Story Points) (e.g. using the Fibonacci sequence). (The effort involved in documentation, creation of test cases, implementation of the non-functional requirements, if applicable, etc. must also be taken into consideration.)
-.  The User Story has sufficient acceptance criteria and is accepted by the team
-.  Acceptance Criteria is written in the GIVEN-WHEN-THEN format, if applicable.
-.  The non-functional requirements applicable to the User Story are mentioned and accepted by the team
