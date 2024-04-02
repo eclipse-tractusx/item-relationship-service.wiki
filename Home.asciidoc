@@ -164,6 +164,7 @@ image:https://github.com/eclipse-tractusx/item-relationship-service/assets/48311
 .  Has the user story been approved by the product owner?
 .  Does the user story have no open "high" and "critical" defects?
 .  Has a code review been performed?
+.  Successful business and technical tests if applicable
 .  Were the code conventions for the implementation followed?
 .  Is the application deployed on the integration/production environment?
 .  Have all system, integration and user acceptance tests been successfully executed and documented?
