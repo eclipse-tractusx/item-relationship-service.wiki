@@ -134,7 +134,7 @@ The Scrum Master is responsible for leading any Scrum or Agile practices to enab
 * If the ticket is completed, the ticket will be assigned to the PO.
 * After PO acceptance, the PR is merged and the ticket is set to <DONE>.
 * If changes are necessary, assign the ticket back to the developer and repeat the cycle.
-* To achieve a uniform standard, follow Google's Code Review Developer Guide as described here 
+* To achieve a uniform standard, follow Google's Code Review Developer Guide as described here https://github.com/eclipse-tractusx/item-relationship-service/wiki/Code-Review[Code-Review]
 
 # IRS Project States
 
