@@ -85,8 +85,8 @@ https://matrix.to/#/#tractusx-irs:matrix.eclipse.org[Matrix IRS Chat]
 * We record meetings when possible, so that team members who could not attend live can listen later.
 
 ## Quality and not Quantity
-* We agree on the linked Definition of Done (DoD) for our user story's and sprints and live by it.
-* We agree on the linked Definition of Ready (DoR) for our user story's and sprints and live by it.
+* We agree on the linked https://github.com/eclipse-tractusx/item-relationship-service/wiki#definition-of-done-dod[Definition of Done (DoD)] for our user story's and sprints and live by it.
+* We agree on the linked https://github.com/eclipse-tractusx/item-relationship-service/wiki#definition-of-ready-dor[Definition of Ready (DoR)] for our user story's and sprints and live by it.
 * The DoD is subject to regular inspection and improvement and should be synchronized with all relevant teams.
 
 ## The Eight Flow Accelerators
