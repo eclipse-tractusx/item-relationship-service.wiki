@@ -21,23 +21,40 @@ The IRS enables to apply business logic along a distributed data chain, for exam
 
 Ad-hoc development of continuous data chains across company boundaries for empowerment of the use cases Circular Economy, Traceability, Quality and the European supply chain act.
 
-# Working Agreement
+# Working Agreement Team 
+
+## Goals of a Working Agreement
+
+A working agreement is a document, or a set of documents, that describe how we work together as a team and what our expectations and principles are.
+The working agreement is created by, aligned & discussed within the team at the beginning of the project, and is stored in Confluence so that it is readily available for everyone working on the project.
+
+## General
+
 * We work as one team towards a common goal, vision and clear scope. 
 * We make sure everyone's voice is heard and listened to.
+* Furthermore, we show all team members equal respect.
+* We make sure to spread our expertise and skills in the team, so no single person is relied on for one skill.
+* Meetings longer than 30 minutes should start 5 minutes later
+
+## Mindset and Awareness of the team 
 * Technical Excellence - Keep on improving, stabilizing, improving quality of this project at any time
-* Clean Code
-* Technical Excellence with a lean approach
-* Keep break the complexity down 
+** Thinking about testing
+** Clean Code
+** Technical Excellence Thinking
+* Continuous Improvement Towards Perfection
+* Lean Thinking
+* Keep break the complexity down 
 
 # Communication Channels
-For Tractus-X project relevant topics use:
-If you need to get in contact with the Catena-X e.v. association use: https://catena-x.net/en/offers-standards/item-relationship-service or 
+* Our central communication channel in Catena-X's Teams is https://matrix.to/#/#tractusx-irs:matrix.eclipse.org.
+* For Tractus-X project, relevant topics use https://matrix.to/#/#tractusx:matrix.eclipse.org
+* If you need to get in contact with the Catena-X e.v. association, use: https://catena-x.net/en/offers-standards/item-relationship-service or 
 mailto:info@catena-x.net[info@catena-x.net,subject,body]
 
 All project specific communication will be handled within this repository. 
 Use:
 
-* **issues** for bugs, or security voulnerabilities
+* **issues** for bugs, or security vulnerabilities
 * **comments** to participate on features or stories topics
 * **discussions** to participate an conceptual work
 * **chat** to get direct contact with the team https://chat.eclipse.org/#/room/#automotive.tractusx:matrix.eclipse.org[https://chat.eclipse.org]
@@ -61,6 +78,26 @@ https://matrix.to/#/#tractusx-irs:matrix.eclipse.org[Matrix IRS Chat]
 * Sick Leave / Vacation 
 * Stuff and topics which is not allowed to share in the public (Compliance C-X)
 
+## Work-life Balance
+* Our core office hours, when we can expect to collaborate via Microsoft Teams, phone or face-to-face are Monday to Friday 9AM - 4PM CE(S)T ,
+* We are not expected to answer emails/messages outside working hours, on weekends or when we are on holidays or vacation.
+* Meetings which take place in addition to the Scrum ceremonies should happen in the afternoon, the morning should stay free for focussed work and/or internal meetings.
+* We record meetings when possible, so that team members who could not attend live can listen later.
+
+## Quality and not Quantity
+* We agree on the linked Definition of Done (DoD) for our user story's and sprints and live by it.
+* We agree on the linked Definition of Ready (DoR) for our user story's and sprints and live by it.
+* The DoD is subject to regular inspection and improvement and should be synchronized with all relevant teams.
+
+## The Eight Flow Accelerators
+* Visualize and limit WIP 
+* Address bottlenecks 
+* Minimize handoffs and dependencies 
+* Get faster feedback 
+* Work on smaller batches
+* Reduce queue lengths
+* Optimize time "in the zone"
+* Remediate legacy policies and practices 
 
 # IRS Project States
 
