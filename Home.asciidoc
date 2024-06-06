@@ -99,6 +99,43 @@ https://matrix.to/#/#tractusx-irs:matrix.eclipse.org[Matrix IRS Chat]
 * Optimize time "in the zone"
 * Remediate legacy policies and practices 
 
+# Scrum Master
+
+The Scrum Master is responsible for leading any Scrum or Agile practices to enable the project to move forward.
+
+* Facilitate standup meetings and hold team accountable for attendance and participation.
+* Keep the meeting moving and give methodical guidance.
+* Make sure all action items are documented and ensure each has an owner and a due date and tracks the open issues.
+* Notes as needed after planning / stand-ups.
+* Make sure that items are moved to the parking lot and ensure follow-up afterward.
+* Maintain a location showing team’s work and status and removing impediments that are blocking the team.
+* Hold the team accountable for results in a supportive fashion.
+* Make sure that project and program documentation are up-to-date.
+* Guarantee the tracking/following up on action items from retrospectives (iteration and release planning) and from daily standup meetings.
+* Facilitate the sprint retrospective.
+* Coach Product Owner and the team in the process, as needed.
+
+## Backlog Management
+
+* We work together on a Definition of Ready (DoR) on Feature and User Story level and all related issues assigned to a sprint need to follow this
+* We communicate what we are working on through the board
+* We assign ourselves a task when we are ready to work on it (not before) and move it to active
+* We capture any work we do related to the project in a user story/task
+* We close our tasks/user stories only when they are done (as described in the Definition of Done)
+* We work with the Product Owner if we want to add a new user story to the sprint.
+* If we add new tasks to the board, we make sure it matches the acceptance criteria of the user story (to avoid scope creep).
+* If it doesn't match the acceptance criteria, we should discuss with the PO to see if we need a new user story for the task or if we should adjust the acceptance criteria.
+* Gherkin syntax is used to define acceptance criteria. Refer to Behavior driven development (BDD) 
+
+## Review process
+* Create a pull request in GitHub
+* Ask a team member to perform the review, in the daily and assign the ticket accordingly. Assign the PR and the ticket to the team member. Note: reviews * should take precedence over starting new stories. Getting some things done is better than starting many things. 
+* The reviewer checks the implemented ticket for correctness, completeness and quality and leaves comments in the PR or the ticket if necessary.
+* If the ticket is completed, the ticket will be assigned to the PO.
+* After PO acceptance, the PR is merged and the ticket is set to <DONE>.
+* If changes are necessary, assign the ticket back to the developer and repeat the cycle.
+* To achieve a uniform standard, follow Google's Code Review Developer Guide as described here 
+
 # IRS Project States
 
 ```mermaid
