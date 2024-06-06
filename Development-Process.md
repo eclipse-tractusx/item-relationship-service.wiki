@@ -82,6 +82,7 @@ IRS using semantic versioning three-part version number. https://semver.org/
 (each step relies on the successful execution of its predecessor)
 
 | | Step | Description | Action | 
+|---|---|---|---|
 | 1 | Add release notes for new version in [CHANGELOG.md](http://changelog.md/) | Format: https://keepachangelog.com/en/1.0.0/ 
 This will then be used by the release workflow to fill the GitHub release description as well as calculate the Helm version to be released.| Manual | 
 | 2 | Create Git tag | This is what triggers the whole automated process. Naming convention: semantic versioned, major.minor.bugfix, e.g. 1.2.3   | Manual |   
