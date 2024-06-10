@@ -14,7 +14,9 @@ Refer to [Source Layout](https://github.com/eclipse-tractusx/item-relationship-s
 * Code coverage >= 80%
 * Writing methods which provide a response to be better testable (avoid void if feasible). 
 
-###  TUT Technical unit tests (Unit Testing Objectives: (TUT technical unit tests))
+###  TUT Technical unit tests 
+
+_Unit Testing Objectives: (TUT technical unit tests)_
 
 * Isolating code section, if possible
 * Verify the correctness and the proper functioning of the code
@@ -24,3 +26,72 @@ Refer to [Source Layout](https://github.com/eclipse-tractusx/item-relationship-s
 * The code base is understandable to any developer
 * Changes could be made quickly without any fear of breaking something
 * Focus on reusability of code wherever possible
+
+### FUT Functional unit tests
+
+_Functional Testing Objectives (FUT unit tests)_
+
+* Testing the functionality for each requirement and acceptance criteria
+* Confidence for fulfilling acceptance criteria
+* Improve the level of quality.
+* Preventing defects
+* Combine multiple units together and test them together, not isolated. 
+* Ensurement and confidence towards feature meets the business requirements and objectives. 
+
+### Clean Coding standards
+
+We generally follow the principles of Clean Code written by Robert C. Martin. 
+We try to incorporate the following grades of [Clean Code Development](https://clean-code-developer.com/) in our work.
+
+## Test code
+
+Rules on code structuring apply to test code as well, though certain linting rules can be relaxed. Copy-pasting is bad in test code as well; instead, refactor tests with utility methods and classes as needed.
+
+We generally use an [AAA test structure](https://java-design-patterns.com/patterns/arrange-act-assert/), and make that structure clear using comments.
+
+`// Arrange
+`
+`myCar = ...;
+`
+`loadVehicleInDatabase(myCar);
+`
+
+`// Act
+`
+`String vehicle = api.getVehicle(myCar);
+`
+
+`// Assert
+`
+`assertThat(vehicle).usingRecursiveComparison().isEqualTo(myCar);`
+
+When suitable, though, we condense Act and Assert into fluent statements.
+
+
+We use fluent testing assertions (rather than static matchers) for a more fluent style and better IDE integration. We use [AssertJ](https://joel-costigliola.github.io/assertj/) and its extension [JsonUnit](https://github.com/lukas-krecan/JsonUnit)[.](https://github.com/lukas-krecan/JsonUnit)
+
+`// Good`
+`assertThat(string).contains("Hello"); // AssertJ`
+`assertThatJson("{\"a\":1, \"b\":2}").isEqualTo("{b:2, a:1}"); // JsonUnit with AssertJ integration`
+
+`// Bad`
+`assertThat(string, contains("Hello")); // Hamcrest - discouraged`
+ 
+We use [JavaFaker](https://github.com/DiUS/java-faker) for generating sample values for testing. This is preferred to hard-coding values in tests that make tests less readable and robust.
+
+`// Good`
+`Faker faker = new Faker();`
+`String name = faker.name().fullName(); // Miss Samanta Schmidt`
+`String vin = faker.vehicle().vin();`
+
+`// Bad`
+`String vin = "YS3DD78N4X7055320"; // "Magic value" - discouraged`
+
+For integration and smoke testing, we use [REST Assured](https://rest-assured.io/) for robust client code generation and fluent assertions, and are categorized using JUnit5 [Tags](https://junit.org/junit5/docs/5.0.2/api/org/junit/jupiter/api/Tag.html):
+
+* IntegrationTests
+* SmokeTests
+
+The maven surefire plugin is configured to run only tests tagged as "IntegrationTests" as default. SmokeTests can be run either manually from the IDE or by overriding the "groups" configuration:
+
+`mvn -Dgroups=SmokeTests test`
