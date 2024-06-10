@@ -99,4 +99,40 @@ For integration and smoke testing, we use [REST Assured](https://rest-assured.io
 
 The maven surefire plugin is configured to run only tests tagged as "IntegrationTests" as default. SmokeTests can be run either manually from the IDE or by overriding the "groups" configuration:
 
-`mvn -Dgroups=SmokeTests test`
+````
+mvn -Dgroups=SmokeTests test
+````
+
+## Code Analysis, Linting and Code Coverage
+
+Consistent style increases readability and maintainability of the code base. Hence, we use analyzers to enforce consistency and style rules. We enforce the code style and rules in the CI to avoid merging code that does not comply with standards.
+
+|Tool|Scope|Rule|Configuration (via files/annotation) |
+|---|---|---|---| 
+|[Tidy](https://www.mojohaus.org/tidy-maven-plugin/)| nforce Maven [POM Code Convention](http://maven.apache.org/developers/conventions/code.html#POM_Code_Convention)| Fail build on untidy pom.xml | N/A | 
+| [SpotBugs](https://spotbugs.github.io/) | Static analysis to look for bugs in Java code. Successor of popular FindBugs tool | Fail build on violations | ci/spotbugs-excludes.xml @SuppressFBWarnings(...)| 
+| [FindSecBugs](https://find-sec-bugs.github.io/) |SpotBugs plugin adding security bugs coverage|  Fail build on violations| N/A| 
+| [Checkstyle](https://github.com/checkstyle/checkstyle) | Enforce coding standard | Fail build on violations| ci/checkstyle-suppressions.xml Code style based on [Azure Java SDK](https://github.com/Azure/azure-sdk-for-java/blob/master/eng/code-quality-reports/src/main/resources/checkstyle/checkstyle.xml). @SuppressWarnings("checkstyle:XXX") | 
+| [PMD](https://pmd.github.io/) | Source code analyzer to finds common programming flaws | Fail build on violations | ci/pmd-rules.xml @SuppressWarnings("PMD.XXX") | 
+| [JaCoCo](https://www.eclemma.org/jacoco/) | Test coverage| Fail build on coverage < 80%| pom.xml @ExcludeFromCodeCoverageGeneratedReport |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
