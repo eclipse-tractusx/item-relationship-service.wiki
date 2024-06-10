@@ -49,43 +49,48 @@ Rules on code structuring apply to test code as well, though certain linting rul
 
 We generally use an [AAA test structure](https://java-design-patterns.com/patterns/arrange-act-assert/), and make that structure clear using comments.
 
-`// Arrange
-`
-`myCar = ...;
-`
-`loadVehicleInDatabase(myCar);
-`
+````
+// Arrange
 
-`// Act
-`
-`String vehicle = api.getVehicle(myCar);
-`
+myCar = ...;
 
-`// Assert
-`
-`assertThat(vehicle).usingRecursiveComparison().isEqualTo(myCar);`
+loadVehicleInDatabase(myCar);
+
+// Act
+
+String vehicle = api.getVehicle(myCar);
+
+// Assert
+
+assertThat(vehicle).usingRecursiveComparison().isEqualTo(myCar);
+````
 
 When suitable, though, we condense Act and Assert into fluent statements.
 
 
 We use fluent testing assertions (rather than static matchers) for a more fluent style and better IDE integration. We use [AssertJ](https://joel-costigliola.github.io/assertj/) and its extension [JsonUnit](https://github.com/lukas-krecan/JsonUnit)[.](https://github.com/lukas-krecan/JsonUnit)
 
-`// Good`
-`assertThat(string).contains("Hello"); // AssertJ`
-`assertThatJson("{\"a\":1, \"b\":2}").isEqualTo("{b:2, a:1}"); // JsonUnit with AssertJ integration`
+````
+// Good
+assertThat(string).contains("Hello"); // AssertJ
+assertThatJson("{\"a\":1, \"b\":2}").isEqualTo("{b:2, a:1}"); // JsonUnit with AssertJ integration
 
-`// Bad`
-`assertThat(string, contains("Hello")); // Hamcrest - discouraged`
+// Bad
+assertThat(string, contains("Hello")); // Hamcrest - discouraged
+
+````
  
 We use [JavaFaker](https://github.com/DiUS/java-faker) for generating sample values for testing. This is preferred to hard-coding values in tests that make tests less readable and robust.
 
-`// Good`
-`Faker faker = new Faker();`
-`String name = faker.name().fullName(); // Miss Samanta Schmidt`
-`String vin = faker.vehicle().vin();`
+````
+// Good
+Faker faker = new Faker();
+String name = faker.name().fullName(); // Miss Samanta Schmidt
+String vin = faker.vehicle().vin();
 
-`// Bad`
-`String vin = "YS3DD78N4X7055320"; // "Magic value" - discouraged`
+// Bad
+String vin = "YS3DD78N4X7055320"; // "Magic value" - discouraged
+````
 
 For integration and smoke testing, we use [REST Assured](https://rest-assured.io/) for robust client code generation and fluent assertions, and are categorized using JUnit5 [Tags](https://junit.org/junit5/docs/5.0.2/api/org/junit/jupiter/api/Tag.html):
 
