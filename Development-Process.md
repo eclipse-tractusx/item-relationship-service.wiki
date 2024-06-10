@@ -78,15 +78,3 @@ IRS using semantic versioning three-part version number. https://semver.org/
 
 * Defined software state. 
 
-## Release process steps
-(each step relies on the successful execution of its predecessor)
-
-| | Step | Description | Action | 
-|---|---|---|---|
-| 1 | Add release notes for new version in [CHANGELOG.md](http://changelog.md/) | Format: https://keepachangelog.com/en/1.0.0/ 
-This will then be used by the release workflow to fill the GitHub release description as well as calculate the Helm version to be released.| Manual | 
-| 2 | Create Git tag | This is what triggers the whole automated process. Naming convention: semantic versioned, major.minor.bugfix, e.g. 1.2.3   | Manual |   
-| 2.1 | Build application, execute unit tests and push Docker image | https://github.com/eclipse-tractusx/item-relationship-service/actions | Automated| 
-| 2.2 | Create GitHub release | Use the information from CHANGELOG.md to fill in the GitHub release description | Automated | 
-| 2.3 | Release Helm charts | A PR is automatically prepared to increase the Helm chart version and use the newly released IRS version. For this step, it is necessary that the new Helm chart version is already defined in the CHANGELOG.md. | Automated | 
-| 3 | Accept and merge PR for Helm release | This will trigger the next workflows and release the Helm chart. | Manual | 
