@@ -142,17 +142,19 @@ The Scrum Master is responsible for leading any Scrum or Agile practices to enab
 %%{init: {'theme':'dark'}}%%
 flowchart LR
     0([new issue\n bug\nsecurity finding])
-    inbox([INBOX])
-    backlog([BACKLOG])
-    next(NEXT)
-    wip(WORK IN PROGRESS)
-    inr(IN REVIEW)
-    done(DONE)
+    inbox([inbox])
+    backlog([backlog])
+    next(next)
+    wip(wip)
+    test(test)
+    inr(review)
+    done(done)
     0 --> inbox
     inbox -.->|refinement\nmeeting| backlog
     backlog -.->|iteration planning\nmeeting| next
     next -.-> wip
-    wip -.-> inr
+    wip -.-> test 
+    test -.-> inr
     inr -.-> done
     
     style inbox fill:#2d333b,stroke:#444c56,stroke-width:0.5px,color:#768390
