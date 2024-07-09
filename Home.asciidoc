@@ -167,19 +167,22 @@ flowchart LR
 image:https://github.com/eclipse-tractusx/item-relationship-service/assets/48311334/14ba6fd5-d38e-4c4b-8441-706699eceada[githubprocess]
 
 
-## INBOX
+## Inbox
 All new issues (Bugs, Stories, Security vulerabilities) will be collected in the inbox.
 
-## BACKLOG
+## Backlog
 Issues which have already been sighted and some first refinement has been conducted. Issues within the backlog are reasonable items, which will be further dealt within the development of this project. **The issue needs to match to the vision and mission of this project!**
 
-## NEXT
+## next
 This State reflects a Sprint based log of issues, which are planned to be finished within the sprint.
 
-## WIP
+## wip
 Currently Issues, which work is in progress. 
 
-## IN REVIEW
+## test
+Issue is in test. Create test cases for acceptance criteria. 
+
+## review
 Issues on which the review process and test are being conducted.
 
 ### Review Process
